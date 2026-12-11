@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DigitalBank/DigitalBank.csproj" Id="985285c2-fe56-4cfc-a87b-4bcfe6db85f2">
+    <BuildDependency Project="DigitalBankService/DigitalBankService.csproj" />
+  </Project>
+  <Project Path="DigitalBankService/DigitalBankService.csproj" Id="ea9792e6-543e-4972-b3cf-0b27177a1a3e" />
+</Solution>

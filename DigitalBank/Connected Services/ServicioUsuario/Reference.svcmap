@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="dc332861-2837-4c39-ba37-7a9ca389efbc" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:61588/UsuarioServices.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="UsuarioServices.xsd" MetadataType="Schema" ID="4593d3e8-33d3-421a-a733-082726db8356" SourceId="1" SourceUrl="http://localhost:61588/UsuarioServices.svc?xsd=xsd1" />
+    <MetadataFile FileName="UsuarioServices.disco" MetadataType="Disco" ID="f87990a5-99bb-4952-94ba-36bfc42cc8ae" SourceId="1" SourceUrl="http://localhost:61588/UsuarioServices.svc?disco" />
+    <MetadataFile FileName="UsuarioServices1.xsd" MetadataType="Schema" ID="f4f91752-b70d-4743-8429-83f2ef61e4c0" SourceId="1" SourceUrl="http://localhost:61588/UsuarioServices.svc?xsd=xsd2" />
+    <MetadataFile FileName="UsuarioService.wsdl" MetadataType="Wsdl" ID="d0f142c0-0c78-4cf6-8d5d-b3ae25454138" SourceId="1" SourceUrl="http://localhost:61588/UsuarioServices.svc?wsdl" />
+    <MetadataFile FileName="UsuarioServices2.xsd" MetadataType="Schema" ID="c1620b35-4859-4504-b434-1f21385a0baa" SourceId="1" SourceUrl="http://localhost:61588/UsuarioServices.svc?xsd=xsd0" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>
